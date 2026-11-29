@@ -149,8 +149,8 @@ function GetSeason()
 	endif
 
 	elm := FindConfigElem(cfg, season);
-	dawnmsgs := GetConfigStringArray(elm, "DawnMsgs");
-	duskmsgs := GetConfigStringArray(elm, "DuskMsgs");
+	dawnmsgs := GetConfigStringArray(elm, "DawnMsg");
+	duskmsgs := GetConfigStringArray(elm, "DuskMsg");
 	t := (transition + GetConfigInt(elm, "Transition") ) * 60;
 	n := (nightlength + GetConfigInt(elm, "Night") ) * 60;
 	d := (daylength * 60) - (t + t) - n;
