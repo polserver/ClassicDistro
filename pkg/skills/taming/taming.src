@@ -119,7 +119,6 @@ program tame( who )
   endif
   if(SkillCheck(who, TAMING, difficulty + 10, points))
     SendSysMessage(who, "You successfully tame the " + thename);
-    Run_Script_To_Completion(":spawnregion:death", thecreature);
     thecreature.script := "tamed";
     SetObjProperty(thecreature, "master", who.serial);
     SetObjProperty(thecreature,"script",thecreature.script);
