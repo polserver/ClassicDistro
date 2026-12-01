@@ -22,9 +22,11 @@ program angry_bees (bees)
 	if (creator)
 		SetScriptController(creator);
 	endif
-
 	var victims := ListMobilesNearLocation(bees.x, bees.y, bees.z, 2, bees.realm);
-	var mainvictim := victims [RandomInt(victims.size() ) + 1 ];
+	var mainvictim := 0;
+	if ( victims.size() > 0 )
+		mainvictim := victims[RandomInt(victims.size()) + 1];
+	endif
 	var lastattack := 0;
 	repeat
 		if ( ReadGameClock() > lastattack )
