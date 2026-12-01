@@ -380,7 +380,7 @@ function WeaponTable(item)
   endif
   count := 0;
   var num, val;
-  while(count <= counter)
+  while((count <= counter) && (len(newarray) > 0))
     num := RandomInt(len(newarray)) + 1;
     val := newarray[num];
     case(val)
